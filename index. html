@@ -1,0 +1,169 @@
+html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogos Ágora | Gabriel</title>
+  <style>
+    :root {
+      --primary: #111827;
+      --accent: #e11d48;
+      --whatsapp: #25D366;
+      --bg: #f9fafb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.5; }
+    header {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 { font-size: 1.7rem; margin-bottom: 0.4rem; }
+    header p { color: #d1d5db; max-width: 500px; margin: 0 auto; font-size: 0.95rem; }
+    .container { max-width: 650px; margin: 1.5rem auto; padding: 0 1rem; }
+    .section-title { font-size: 1.25rem; margin-bottom: 1rem; border-left: 4px solid var(--accent); padding-left: 0.75rem; }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .tag { font-size: 0.75rem; color: var(--accent); font-weight: 700; text-transform: uppercase; }
+    .card h3 { font-size: 1.15rem; margin: 0.25rem 0; }
+    .details { font-size: 0.9rem; color: var(--muted); margin-bottom: 1rem; }
+    .btn-group { display: flex; flex-direction: column; gap: 0.6rem; }
+    .btn-pdf {
+      display: block;
+      text-align: center;
+      background: var(--primary);
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 0.8rem;
+      border-radius: 8px;
+    }
+    .btn-wa {
+      display: block;
+      text-align: center;
+      background: var(--whatsapp);
+      color: #064e3b;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 0.8rem;
+      border-radius: 8px;
+    }
+    .steps {
+      background: var(--card);
+      padding: 1.25rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      margin-top: 1.5rem;
+    }
+    .steps ul { margin-left: 1.2rem; margin-top: 0.5rem; font-size: 0.95rem; }
+    .steps li { margin-bottom: 0.45rem; }
+    footer { text-align: center; padding: 1.5rem 1rem 5rem; color: var(--muted); font-size: 0.85rem; }
+    .float-wa {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      background: var(--whatsapp);
+      color: #064e3b;
+      font-weight: 700;
+      padding: 0.85rem 1.2rem;
+      border-radius: 999px;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Catálogos Ágora • Gabriel</h1>
+    <p>Explora los catálogos vigentes y haz tu pedido directo por WhatsApp.</p>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Catálogos Disponibles</h2>
+
+    <!-- CATÁLOGO 1: AG ROPA DIGITAL -->
+    <article class="card">
+      <span class="tag">Catálogo Digital</span>
+      <h3>Ágora Ropa Digital</h3>
+      <p class="details">Abre el catálogo para ver prendas, tallas disponibles y precios en quetzales.</p>
+      <div class="btn-group">
+        <a class="btn-pdf" href="https://google.com" target="_blank">📄 Ver Catálogo Ropa Digital</a>
+        <a class="btn-wa" href="https://wa.me." target="_blank">📲 Pedir de Ropa Digital</a>
+      </div>
+    </article>
+
+    <!-- CATÁLOGO 2: AG MARCAS DIGITAL -->
+    <article class="card">
+      <span class="tag">Catálogo Digital</span>
+      <h3>Ágora Marcas Digital</h3>
+      <p class="details">Explora artículos de marca, tallas y precios vigentes en quetzales.</p>
+      <div class="btn-group">
+        <a class="btn-pdf" href="https://google.com" target="_blank">📄 Ver Catálogo Marcas Digital</a>
+        <a class="btn-wa" href="https://wa.me." target="_blank">📲 Pedir de Marcas Digital</a>
+      </div>
+    </article>
+
+    <!-- CATÁLOGO 3: AG HOME DIGITAL -->
+    <article class="card">
+      <span class="tag">Catálogo Digital</span>
+      <h3>Ágora Home Digital</h3>
+      <p class="details">Artículos para el hogar, cocina, decoración y precios vigentes en quetzales.</p>
+      <div class="btn-group">
+        <a class="btn-pdf" href="https://google.com" target="_blank">📄 Ver Catálogo Home Digital</a>
+        <a class="btn-wa" href="https://wa.me." target="_blank">📲 Pedir de Home Digital</a>
+      </div>
+    </article>
+
+    <!-- CATÁLOGO 4: AG CALZADO -->
+    <article class="card">
+      <span class="tag">Catálogo Digital</span>
+      <h3>Ágora Calzado</h3>
+      <p class="details">Tenis, sandalias, zapatos casuales y formales con tallas y precios en quetzales.</p>
+      <div class="btn-group">
+        <a class="btn-pdf" href="https://google.com" target="_blank">📄 Ver Catálogo Calzado</a>
+        <a class="btn-wa" href="https://wa.me." target="_blank">📲 Pedir de Calzado</a>
+      </div>
+    </article>
+
+    <!-- CATÁLOGO 5: AG ESPECIAL DIGITAL -->
+    <article class="card">
+      <span class="tag">Edición Especial</span>
+      <h3>Ágora Especial Digital</h3>
+      <p class="details">Selección especial de productos, ofertas y novedades vigentes en quetzales.</p>
+      <div class="btn-group">
+        <a class="btn-pdf" href="https://google.com" target="_blank">📄 Ver Catálogo Especial Digital</a>
+        <a class="btn-wa" href="https://wa.me." target="_blank">📲 Pedir de Especial Digital</a>
+      </div>
+    </article>
+
+    <section class="steps">
+      <h2 class="section-title">¿Cómo hacer tu pedido?</h2>
+      <ul>
+        <li><strong>Abre el catálogo:</strong> Toca el botón negro del catálogo que desees ver en tu celular.</li>
+        <li><strong>Elige tus artículos:</strong> Toma captura o anota el código y talla del producto que te guste.</li>
+        <li><strong>Envía tu pedido:</strong> Toca el botón verde de WhatsApp y mándame la foto o código para confirmar existencia.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Atención personalizada por Gabriel • WhatsApp: +502 3877 7679 • Guatemala
+  </footer>
+
+  <a class="float-wa" href="https://wa.me." target="_blank">
+    💬 WhatsApp
+  </a>
+
+</body>
+</html>
